@@ -1,0 +1,6 @@
+{
+  "name": "Clean Company",
+  "description": "A modern, professional, and fully responsive landing page for Clean Company, offering home, office, deep, and move-in/out cleaning services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
